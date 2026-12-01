@@ -1,40 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f8eee9">
-  <meta name="description" content="Kartini Makeup Artist & Studio — Coming Soon.">
-  <title>Kartini Makeup Artist &amp; Studio | Coming Soon</title>
+  <meta name="description" content="Kartini Makeup Artist & Studio — Coming Soon">
+  <title>Kartini Makeup Artist &amp; Studio — Coming Soon</title>
   <style>
     * { box-sizing: border-box; }
-    html, body {
-      width: 100%;
-      height: 100%;
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
-      background: #f8eee9;
-    }
-    main {
-      width: 100vw;
-      height: 100vh;
-      height: 100dvh;
-      overflow: hidden;
-    }
-    img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #f8eee9; }
+    main { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; }
+    picture, img { display: block; width: 100%; height: 100%; }
+    img { object-fit: cover; object-position: center; }
   </style>
 </head>
 <body>
   <main>
-    <img src="assets/kartini-coming-soon.png"
-         alt="Kartini Makeup Artist & Studio — Coming Soon">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/kartini-mobile.png">
+      <img src="assets/kartini-desktop.png" alt="Kartini Makeup Artist & Studio — Coming Soon">
+    </picture>
   </main>
 </body>
 </html>
